@@ -1,0 +1,367 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-primary text-slate-100;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* Premium Button Styles */
+  .btn-primary {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(to right, rgb(37, 99, 235), rgb(29, 78, 216));
+    color: white;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(to right, rgb(29, 78, 216), rgb(23, 64, 185));
+    box-shadow: 0 8px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .btn-secondary {
+    padding: 0.75rem 1.5rem;
+    border: 2px solid rgb(100, 116, 139);
+    color: rgb(203, 213, 225);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+
+  .btn-secondary:hover {
+    border-color: rgb(148, 163, 184);
+    color: rgb(226, 232, 240);
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  /* Section Styles - Apple Inspired */
+  .section-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: white;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.015em;
+  }
+
+  @media (min-width: 768px) {
+    .section-title {
+      font-size: 3.75rem;
+    }
+  }
+
+  .section-subtitle {
+    font-size: 1.125rem;
+    color: rgb(148, 163, 184);
+    margin-bottom: 3rem;
+    font-weight: 300;
+    max-width: 42rem;
+  }
+
+  /* Premium Card Styles */
+  .card {
+    background: rgba(59, 130, 246, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    transition: all 0.3s;
+  }
+
+  .card:hover {
+    border-color: rgba(59, 130, 246, 0.5);
+    background: rgba(59, 130, 246, 0.1);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.15);
+  }
+
+  /* Glass Morphism Effects */
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+  }
+
+  .glass-hover {
+    transition: all 0.3s;
+  }
+
+  .glass-hover:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Smooth Animations */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) rotateX(0deg) rotateY(0deg);
+    }
+    50% {
+      transform: translateY(-30px) rotateX(5deg) rotateY(10deg);
+    }
+  }
+
+  @keyframes rotate3d {
+    0% {
+      transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+    100% {
+      transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+    }
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(220, 38, 38, 0.5), inset 0 0 20px rgba(220, 38, 38, 0.3);
+    }
+    50% {
+      box-shadow: 0 0 40px rgba(251, 191, 36, 0.8), inset 0 0 30px rgba(251, 191, 36, 0.5);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  /* New 3D Animations for Professional UI */
+  @keyframes blob-3d {
+    0%, 100% {
+      transform: translate(0, 0) scale(1) rotateX(0deg) rotateY(0deg);
+      opacity: 0.3;
+    }
+    25% {
+      transform: translate(20px, -30px) scale(1.1) rotateX(15deg) rotateY(15deg);
+      opacity: 0.4;
+    }
+    50% {
+      transform: translate(-10px, 20px) scale(0.9) rotateX(-10deg) rotateY(20deg);
+      opacity: 0.35;
+    }
+    75% {
+      transform: translate(-20px, -10px) scale(1.05) rotateX(5deg) rotateY(-15deg);
+      opacity: 0.4;
+    }
+  }
+
+  @keyframes rotate-3d-slow {
+    0% {
+      transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+    100% {
+      transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+    }
+  }
+
+  @keyframes profile-float {
+    0%, 100% {
+      transform: translateY(0px) rotateX(0deg) rotateY(0deg);
+    }
+    25% {
+      transform: translateY(-15px) rotateX(5deg) rotateY(-5deg);
+    }
+    50% {
+      transform: translateY(-25px) rotateX(-3deg) rotateY(8deg);
+    }
+    75% {
+      transform: translateY(-10px) rotateX(4deg) rotateY(-3deg);
+    }
+  }
+
+  @keyframes float-particle {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0;
+    }
+    50% {
+      transform: translate(10px, -15px) scale(1.2);
+      opacity: 0.6;
+    }
+  }
+
+  @keyframes scroll-down {
+    0%, 20% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+
+  .animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out;
+  }
+
+  .animate-slideInLeft {
+    animation: slideInLeft 0.6s ease-out;
+  }
+
+  .animate-slideInRight {
+    animation: slideInRight 0.6s ease-out;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-rotate-3d {
+    animation: rotate3d 8s linear infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+
+  /* New 3D Animation Classes */
+  .animate-blob-3d {
+    animation: blob-3d 8s ease-in-out infinite;
+  }
+
+  .animate-rotate-3d-slow {
+    animation: rotate-3d-slow 8s linear infinite;
+  }
+
+  .animate-profile-float {
+    animation: profile-float 6s ease-in-out infinite;
+  }
+
+  .animate-float-particle {
+    animation: float-particle 6s ease-in-out infinite;
+  }
+
+  .animate-scroll-down {
+    animation: scroll-down 1.5s ease-in-out infinite;
+  }
+
+  /* Hover Effects - Subtle, no aggressive animations */
+  .hover-lift {
+    transition: all 0.3s duration-300;
+  }
+
+  .hover-lift:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    transform: translateY(-4px);
+  }
+
+  .hover-scale {
+    transition: transform 0.3s;
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  /* Text Utilities */
+  .text-gradient {
+    background: linear-gradient(to right, rgb(248, 113, 113), rgb(251, 191, 36), rgb(59, 130, 246));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-light {
+    font-weight: 300;
+    letter-spacing: 0.05em;
+  }
+
+  /* 3D Perspective */
+  .perspective {
+    perspective: 1000px;
+  }
+
+  .transform-3d {
+    transform-style: preserve-3d;
+  }
+
+  /* Gradient Text Animation */
+  .gradient-text-animate {
+    background: linear-gradient(
+      90deg,
+      #dc2626,
+      #fbbf24,
+      #3b82f6,
+      #dc2626
+    );
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* 3D Transform utilities */
+  .rotate-x-0 {
+    --tw-rotate-x: 0deg;
+    transform: rotateX(var(--tw-rotate-x));
+  }
+
+  .rotate-y-0 {
+    --tw-rotate-y: 0deg;
+    transform: rotateY(var(--tw-rotate-y));
+  }
+}
